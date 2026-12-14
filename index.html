@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Vision Assistant</title>
+
+    <meta name="theme-color" content="#5346b6">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+    <script src="pwa.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a class="brand" href="index.html">
+            <svg aria-hidden="true" viewBox="0 0 64 40">
+                <path d="M3 20Q32 -12 61 20Q32 52 3 20Z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="5">
+                </path>
+                <circle cx="32" cy="20" r="10"
+                        fill="currentColor">
+                </circle>
+            </svg>
+
+            Smart Vision Assistant
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html" class="active"
+               aria-current="page">Home</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+
+        <section class="copy">
+
+            <span class="eyebrow">
+                ✦ AI-Powered
+            </span>
+
+            <h1>
+                Smart Vision
+                <span>Assistant</span>
+            </h1>
+
+            <p>
+                An intelligent vision system
+                <br>
+                for visually impaired people.
+            </p>
+
+            <div class="line"></div>
+
+            <div class="actions">
+                <a class="btn primary" href="start.html">
+                    ▶ Start
+                </a>
+
+                <a class="btn secondary" href="about.html">
+                    ⓘ About Us
+                </a>
+            </div>
+
+        </section>
+
+        <div class="art">
+            <img src="assets/laptop.webp"
+                 alt="Illustration of a laptop with a vision scanning interface">
+        </div>
+
+    </main>
+
+    <svg class="waves"
+         aria-hidden="true"
+         viewBox="0 0 1440 180"
+         preserveAspectRatio="none">
+
+        <defs>
+            <linearGradient id="w">
+                <stop stop-color="#c084fc"/>
+                <stop offset=".5" stop-color="#60a5fa"/>
+                <stop offset="1" stop-color="#8b5cf6"/>
+            </linearGradient>
+        </defs>
+
+        <path
+            d="M0 20 C220 0 390 160 720 145 S1200 10 1440 0 V180 H0Z"
+            fill="url(#w)"
+            stroke="#eee5ff"
+            stroke-width="3">
+        </path>
+
+        <path
+            d="M0 150 Q180 30 400 115 T800 120 T1440 125 V180 H0Z"
+            fill="#5145d5"
+            opacity=".7">
+        </path>
+
+    </svg>
+
+</body>
+</html>

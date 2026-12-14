@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Start | Smart Vision</title>
+
+    <meta name="theme-color" content="#5346b6">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+    <script src="script.js" defer></script>
+    <script src="pwa.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a class="brand" href="index.html">
+            Smart Vision Assistant
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+
+    <main class="panel">
+
+        <h1>Choose a function</h1>
+
+        <div class="choices">
+
+            <button class="btn secondary"
+                    type="button"
+                    aria-pressed="false">
+                Object Detection
+            </button>
+
+            <button class="btn secondary"
+                    type="button"
+                    aria-pressed="false">
+                Object Recognition
+            </button>
+
+        </div>
+
+        <p id="selection" role="status">
+            Select a function to continue.
+        </p>
+
+        <h2>Voice input</h2>
+
+        <div class="actions">
+
+            <button class="btn primary"
+                    id="record"
+                    type="button">
+                Start recording
+            </button>
+
+            <button class="btn secondary"
+                    id="stop"
+                    type="button"
+                    disabled>
+                Stop
+            </button>
+
+        </div>
+
+        <p id="status" role="status">
+            Microphone not started.
+        </p>
+
+        <audio id="audio" controls hidden></audio>
+
+        <p>AI processing is not connected yet.</p>
+
+    </main>
+
+</body>
+</html>
